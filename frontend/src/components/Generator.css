@@ -1,0 +1,98 @@
+
+
+.generator-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2, #ff758c);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 10px;
+}
+
+
+.generator-card {
+  border: none !important;
+  border-radius: 22px !important;
+  padding: 28px !important;
+  background: rgba(255, 255, 255, 0.92) !important;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2) !important;
+}
+
+
+.generator-title {
+  font-weight: 800;
+  font-size: 28px;
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.generator-subtitle {
+  color: #6c757d;
+  margin: 0;
+}
+
+
+.generator-input,
+.generator-select {
+  border-radius: 14px !important;
+  padding: 14px 14px !important;
+  border: 1px solid rgba(0, 0, 0, 0.08) !important;
+  box-shadow: none !important;
+}
+
+
+.generator-input:focus,
+.generator-select:focus {
+  border-color: #5b86e5 !important;
+  box-shadow: 0 0 0 0.2rem rgba(91, 134, 229, 0.25) !important;
+}
+
+
+.generate-btn {
+  width: 100%;
+  border: none !important;
+  border-radius: 16px !important;
+  padding: 16px !important;
+  font-size: 18px !important;
+  font-weight: 800 !important;
+  background: linear-gradient(90deg, #36d1dc, #5b86e5) !important;
+  box-shadow: 0 12px 30px rgba(91, 134, 229, 0.35);
+  transition: 0.25s ease;
+}
+
+.generate-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 45px rgba(91, 134, 229, 0.45);
+}
+
+
+.logout-btn {
+  border-radius: 14px !important;
+  font-weight: 700 !important;
+  padding: 10px 16px !important;
+}
+
+
+.result-card {
+  border: none !important;
+  border-radius: 18px !important;
+  padding: 18px !important;
+  background: linear-gradient(135deg, #fdfbfb, #ebedee) !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12) !important;
+}
+
+
+.result-heading {
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.caption-item {
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.75);
+  margin-bottom: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
